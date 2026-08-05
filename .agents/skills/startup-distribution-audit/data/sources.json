@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "title": "Startup Distribution Audit Resources",
+    "version": "1.0",
+    "compiled_date": "2026-03-07",
+    "data_freshness_note": "Compiled from verified sources through early 2026. URLs and benchmarks should be periodically verified."
+  },
+  "books": [
+    {
+      "title": "Traction: How Any Startup Can Achieve Explosive Customer Growth",
+      "author": "Gabriel Weinberg & Justin Mares",
+      "year": 2015,
+      "isbn13": "978-1591848363",
+      "key_contribution": "Bullseye Framework for channel selection; 19 traction channels taxonomy.",
+      "topics": ["channel_selection", "distribution", "testing"]
+    },
+    {
+      "title": "Product-Led Growth: How to Build a Product That Sells Itself",
+      "author": "Wes Bush",
+      "year": 2019,
+      "isbn13": "978-1798434963",
+      "key_contribution": "PLG framework: free tier design, activation, time-to-value optimization.",
+      "topics": ["plg", "activation", "free_tier"]
+    },
+    {
+      "title": "Obviously Awesome",
+      "author": "April Dunford",
+      "year": 2019,
+      "isbn13": "978-1999023003",
+      "key_contribution": "Positioning framework: competitive alternatives, unique attributes, target customers.",
+      "topics": ["positioning", "icp", "messaging"]
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "Bullseye Framework",
+      "source": "Weinberg & Mares, Traction (2015)",
+      "url": "https://www.amazon.com/Traction-Startup-Achieve-Explosive-Customer/dp/1591848369",
+      "description": "Three-ring channel prioritization: brainstorm all channels, test middle ring, focus on bullseye."
+    },
+    {
+      "name": "RICE Scoring",
+      "source": "Intercom / Demand Curve",
+      "url": "https://www.gomega.ai/blog/prioritize-marketing-channels/",
+      "description": "Channel scoring: (Reach × Impact × Confidence) / Effort."
+    },
+    {
+      "name": "Distribution Moat Framework",
+      "source": "Rick Koleta, The Koleta Brief (2025)",
+      "url": "https://rickkoleta.com/the-2025-distribution-playbook-why-distribution-is-the-only-moat-that-matters-30b96961403e",
+      "description": "Owned audience, network effects, switching costs, ecosystem position as primary defensibility levers."
+    }
+  ],
+  "benchmarks": {
+    "activation": {
+      "source": "June.so B2B Activation Benchmarks (2022–2025)",
+      "url": "https://june.so/benchmarks/b2b%2Bactivation",
+      "pre_seed_week1": "43% median",
+      "seed_week1": "27% median",
+      "series_a_week1": "43% median",
+      "plg_target": "20–40%"
+    },
+    "retention": {
+      "source": "Maxio 2025 SaaS Benchmarks; Forth & Scale 2025",
+      "url": "https://www.maxio.com/resources/2025-saas-benchmarks-report",
+      "gross_revenue_retention_median": "88%",
+      "net_revenue_retention_median": "101%",
+      "logo_retention_median": "86%"
+    },
+    "growth": {
+      "source": "Lighter Capital 2025 B2B SaaS Benchmarks",
+      "url": "https://www.lightercapital.com/blog/2025-b2b-saas-startup-benchmarks",
+      "median_annual_growth_2025": "28%",
+      "top_quartile_growth_2025": "65%"
+    },
+    "viral_coefficient": {
+      "minimum_viable": "0.3",
+      "good": "0.3–0.5",
+      "strong": ">0.7"
+    },
+    "plg": {
+      "source": "ProductLed + OpenView (2024–2025)",
+      "free_trial_to_paid_median": "9%",
+      "free_trial_to_paid_top_quartile": "15–25%",
+      "freemium_to_paid_median": "2–5%",
+      "freemium_to_paid_top_quartile": "5–10%"
+    },
+    "competitive_window": {
+      "source": "Tatum Dale (2025); Kingy AI (2025)",
+      "url": "https://tatumdale.com/why-saas-features-copied-uncopiable-advantages/",
+      "features_copied_within_6_months": "80% of SaaS features",
+      "advanced_team_replication_time": "2–4 weeks",
+      "full_product_cycle_to_incumbent_clone": "less than 18 months"
+    }
+  },
+  "tools": {
+    "analytics": [
+      {
+        "name": "PostHog",
+        "url": "https://posthog.com",
+        "cost": "Free (self-host or generous cloud tier)",
+        "description": "Open-source product analytics, session replay, feature flags, PQL tracking."
+      },
+      {
+        "name": "Mixpanel",
+        "url": "https://mixpanel.com",
+        "cost": "Free tier / from ~$20/mo",
+        "description": "Event-based analytics. Strong for activation funnel and retention cohorts."
+      },
+      {
+        "name": "Amplitude",
+        "url": "https://amplitude.com",
+        "cost": "Free tier / Growth from ~$49/mo",
+        "description": "Product analytics with behavioral cohorting and experimentation."
+      }
+    ],
+    "distribution_intelligence": [
+      {
+        "name": "Similarweb",
+        "url": "https://similarweb.com",
+        "cost": "Free tier / Paid from ~$167/mo",
+        "description": "Competitor traffic sources, channel mix, and audience overlap."
+      },
+      {
+        "name": "SparkToro",
+        "url": "https://sparktoro.com",
+        "cost": "Free tier / Paid from ~$50/mo",
+        "description": "Audience intelligence: where your ICP spends time online, what they read, who they follow."
+      },
+      {
+        "name": "Ahrefs",
+        "url": "https://ahrefs.com",
+        "cost": "From ~$99/mo",
+        "description": "SEO and content analysis. Keyword gaps, backlink profiles, competitor content audit."
+      }
+    ],
+    "owned_distribution": [
+      {
+        "name": "Beehiiv",
+        "url": "https://beehiiv.com",
+        "cost": "Free tier / Scale from ~$49/mo",
+        "description": "Newsletter platform with built-in growth tools and monetization."
+      },
+      {
+        "name": "Substack",
+        "url": "https://substack.com",
+        "cost": "Free (15% rev share on paid subs)",
+        "description": "Newsletter + community platform. Built-in discovery and recommendations."
+      }
+    ],
+    "launch_platforms": [
+      {
+        "name": "Product Hunt",
+        "url": "https://producthunt.com",
+        "cost": "Free",
+        "description": "Product launch platform. ~10% of launches get homepage featured placement (2025)."
+      },
+      {
+        "name": "Hacker News (Show HN)",
+        "url": "https://news.ycombinator.com",
+        "cost": "Free",
+        "description": "Technical audience launch. High-signal for developer tools and B2B SaaS."
+      }
+    ]
+  },
+  "newsletters": [
+    {
+      "name": "Lenny's Newsletter",
+      "url": "https://lennysnewsletter.com",
+      "focus": "PLG, GTM, retention, activation benchmarks with real company data"
+    },
+    {
+      "name": "Demand Curve",
+      "url": "https://demandcurve.com",
+      "focus": "Tactical channel execution: SEO, paid, content, AI search (GEO/AEO)"
+    },
+    {
+      "name": "OpenView Partners",
+      "url": "https://openviewpartners.com",
+      "focus": "PLG benchmarks, product-led sales, usage-based pricing"
+    },
+    {
+      "name": "Reforge",
+      "url": "https://reforge.com",
+      "focus": "Growth models, retention, engagement loops (course-based)"
+    },
+    {
+      "name": "The Koleta Brief",
+      "url": "https://rickkoleta.com",
+      "focus": "Distribution as moat, GTM, AI-era B2B SaaS growth"
+    }
+  ]
+}

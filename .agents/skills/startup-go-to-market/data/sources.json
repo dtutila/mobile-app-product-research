@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "title": "Startup Go-to-Market Resources",
+    "version": "1.0",
+    "compiled_date": "2026-03-07",
+    "data_freshness_note": "Compiled from verified sources through early 2025. URLs and pricing should be periodically verified."
+  },
+  "books": [
+    {
+      "title": "Traction: How Any Startup Can Achieve Explosive Customer Growth",
+      "author": "Gabriel Weinberg & Justin Mares",
+      "year": 2015,
+      "isbn13": "978-1591848363",
+      "key_contribution": "Bullseye Framework for channel selection and the 19 traction channels.",
+      "gtm_topics": ["channel_strategy", "channel_selection", "testing"]
+    },
+    {
+      "title": "Product-Led Growth: How to Build a Product That Sells Itself",
+      "author": "Wes Bush",
+      "year": 2019,
+      "isbn13": "978-1798434963",
+      "key_contribution": "PLG implementation framework, free model selection, time-to-value optimization.",
+      "gtm_topics": ["plg", "activation", "free_tier_design"]
+    },
+    {
+      "title": "Obviously Awesome",
+      "author": "April Dunford",
+      "year": 2019,
+      "isbn13": "978-1999023003",
+      "key_contribution": "Positioning framework: competitive alternatives, unique attributes, value, target customers, market category.",
+      "gtm_topics": ["positioning", "icp", "differentiation"]
+    },
+    {
+      "title": "The Sales Acceleration Formula",
+      "author": "Mark Roberge",
+      "year": 2015,
+      "isbn13": "978-1119047070",
+      "key_contribution": "Data-driven sales hiring, training, and management for scaling from 0 to $100M.",
+      "gtm_topics": ["sales_motion", "hiring", "metrics"]
+    },
+    {
+      "title": "Crossing the Chasm",
+      "author": "Geoffrey Moore",
+      "year": 2014,
+      "edition": "3rd",
+      "isbn13": "978-0062292988",
+      "key_contribution": "Technology adoption lifecycle and strategies for crossing from early adopters to mainstream.",
+      "gtm_topics": ["market_entry", "segmentation", "positioning"]
+    },
+    {
+      "title": "LOVED: How to Rethink Marketing for Tech Products",
+      "author": "Martina Lauchengco",
+      "year": 2022,
+      "isbn13": "978-1119660873",
+      "key_contribution": "Product marketing framework for positioning, launch, and go-to-market alignment.",
+      "gtm_topics": ["product_marketing", "launch", "positioning"]
+    }
+  ],
+  "tools": {
+    "crm": [
+      {
+        "name": "HubSpot CRM",
+        "url": "https://hubspot.com",
+        "cost": "Free tier / Starter from ~$20/mo",
+        "description": "All-in-one CRM with marketing, sales, and service hubs. Best for startups and SMBs."
+      },
+      {
+        "name": "Salesforce",
+        "url": "https://salesforce.com",
+        "cost": "From ~$25/user/mo",
+        "description": "Enterprise CRM. Best for sales-led, complex pipeline management."
+      }
+    ],
+    "enrichment_and_prospecting": [
+      {
+        "name": "Clay",
+        "url": "https://clay.com",
+        "cost": "From ~$149/mo",
+        "description": "Waterfall enrichment from 75+ data sources. Central orchestration for AI-powered outbound."
+      },
+      {
+        "name": "Apollo",
+        "url": "https://apollo.io",
+        "cost": "Free tier / From ~$49/mo",
+        "description": "275M+ contacts database, email sequences, enrichment. All-in-one prospecting."
+      },
+      {
+        "name": "ZoomInfo",
+        "url": "https://zoominfo.com",
+        "cost": "From ~$15K/yr",
+        "description": "Enterprise contact + intent data. Strongest for large sales orgs."
+      }
+    ],
+    "outbound": [
+      {
+        "name": "Smartlead",
+        "url": "https://smartlead.ai",
+        "cost": "From ~$39/mo",
+        "description": "AI email warming + multi-mailbox cold email at scale."
+      },
+      {
+        "name": "Instantly",
+        "url": "https://instantly.ai",
+        "cost": "From ~$30/mo",
+        "description": "Cold email infrastructure + deliverability optimization."
+      },
+      {
+        "name": "HeyReach",
+        "url": "https://heyreach.io",
+        "cost": "From ~$79/mo",
+        "description": "Multi-account LinkedIn outbound automation."
+      }
+    ],
+    "product_analytics": [
+      {
+        "name": "PostHog",
+        "url": "https://posthog.com",
+        "cost": "Free (self-host or generous cloud tier)",
+        "description": "Open-source product analytics, session replay, feature flags. Good for PLG PQL tracking."
+      },
+      {
+        "name": "Mixpanel",
+        "url": "https://mixpanel.com",
+        "cost": "Free tier / From ~$20/mo",
+        "description": "Event-based product analytics. Strong for activation and retention analysis."
+      },
+      {
+        "name": "Amplitude",
+        "url": "https://amplitude.com",
+        "cost": "Free tier / Growth from ~$49/mo",
+        "description": "Product analytics with behavioral cohorting and experimentation."
+      }
+    ],
+    "partnership_management": [
+      {
+        "name": "PartnerStack",
+        "url": "https://partnerstack.com",
+        "cost": "Custom pricing",
+        "description": "B2B partner management: referral, reseller, and affiliate programs."
+      },
+      {
+        "name": "Impact",
+        "url": "https://impact.com",
+        "cost": "Custom pricing",
+        "description": "Partnership automation platform for affiliates, influencers, and channel partners."
+      }
+    ],
+    "launch_platforms": [
+      {
+        "name": "Product Hunt",
+        "url": "https://producthunt.com",
+        "cost": "Free",
+        "description": "Product launch platform. Potential for 3K-10K+ visits on launch day."
+      },
+      {
+        "name": "Waitlister",
+        "url": "https://waitlister.me",
+        "cost": "Free tier / Paid plans available",
+        "description": "Waitlist management with viral referral mechanics for pre-launch."
+      }
+    ]
+  },
+  "newsletters_and_resources": [
+    {
+      "name": "Lenny's Newsletter",
+      "url": "https://lennysnewsletter.com",
+      "focus": "PLG, GTM, growth frameworks with real company data"
+    },
+    {
+      "name": "First Round Review",
+      "url": "https://review.firstround.com",
+      "focus": "Founder-level GTM, hiring, and scaling insights"
+    },
+    {
+      "name": "Demand Curve",
+      "url": "https://demandcurve.com",
+      "focus": "Tactical channel execution: SEO, paid, content, AI search"
+    },
+    {
+      "name": "OpenView Partners",
+      "url": "https://openviewpartners.com",
+      "focus": "PLG benchmarks, product-led sales, usage-based pricing"
+    },
+    {
+      "name": "Reforge",
+      "url": "https://reforge.com",
+      "focus": "Growth models, retention, engagement loops (course-based)"
+    },
+    {
+      "name": "RevPartners Blog",
+      "url": "https://blog.revpartners.io",
+      "focus": "RevOps alignment, GTM tool comparisons, sales + marketing handoffs"
+    }
+  ],
+  "benchmarks": {
+    "plg_benchmarks": {
+      "source": "ProductLed + OpenView (2024-2025)",
+      "free_trial_to_paid": "9% median, 15-25% top quartile",
+      "freemium_to_paid": "2-5% median, 5-10% top quartile",
+      "pql_adoption": "~24-25% of PLG companies use PQL scoring",
+      "plg_investment_trend": "91% of B2B SaaS increasing PLG investment (2025)"
+    },
+    "sales_benchmarks": {
+      "source": "Various (2024-2025)",
+      "win_rate_new_business": "20-30%",
+      "pipeline_coverage": "3-4x minimum",
+      "cac_payback_target": "<18 months",
+      "magic_number_efficient": ">0.75"
+    }
+  }
+}

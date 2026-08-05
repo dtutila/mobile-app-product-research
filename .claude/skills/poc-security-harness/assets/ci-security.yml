@@ -1,0 +1,66 @@
+# Security gates in CI. Copy to .github/workflows/security.yml
+#
+# Inert until the repo has a GitHub remote — until then, `bun run security`
+# locally plus the pre-commit hook are the enforcement points.
+#
+# Actions are pinned by commit SHA, not tag: tags are mutable, and a compromised
+# action tag executes with this workflow's token. Resolved 2026-08-05 via
+#   gh api repos/<owner>/<repo>/commits/<tag> --jq .sha
+# Re-resolve (and read the diff) when intentionally upgrading.
+
+name: security
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Advisories land after your last commit. A weekly run catches a dependency
+    # that became vulnerable without anything in the repo changing.
+    - cron: '0 9 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  harness:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          # Full history so the secret scan can see more than the tip commit.
+          fetch-depth: 0
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
+        with:
+          # Exact version — must match package.json "engines".
+          bun-version: 1.3.14
+
+      - name: Install (frozen lockfile)
+        working-directory: poc
+        # --frozen-lockfile fails on drift instead of silently resolving new
+        # versions. Never use bare `bun install` in CI.
+        run: bun install --frozen-lockfile
+
+      - name: Security harness
+        run: ./scripts/security-check.sh
+
+      - name: Tests
+        working-directory: poc
+        run: bun test
+
+  # Optional: broader advisory database than the registry feed. Remove if the
+  # extra signal is not worth the CI minutes during the POC.
+  osv:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: OSV scan
+        run: |
+          curl -sSfL -o osv-scanner \
+            https://github.com/google/osv-scanner/releases/latest/download/osv-scanner_linux_amd64
+          chmod +x osv-scanner
+          ./osv-scanner scan --recursive .

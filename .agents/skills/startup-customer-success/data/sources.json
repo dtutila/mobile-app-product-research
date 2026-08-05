@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "title": "Startup Customer Success Resources",
+    "version": "1.0",
+    "compiled_date": "2026-03-07",
+    "data_freshness_note": "Compiled from verified sources through early 2025. URLs, pricing, and benchmarks should be periodically verified."
+  },
+  "books": [
+    {
+      "title": "Customer Success: How Innovative Companies Are Reducing Churn and Growing Recurring Revenue",
+      "author": "Nick Mehta, Dan Steinman, Lincoln Murphy",
+      "year": 2016,
+      "isbn13": "978-1119167969",
+      "key_contribution": "Foundational CS framework: proactive vs reactive, health scoring, segmentation, and the 10 laws of customer success.",
+      "cs_topics": ["health_scoring", "segmentation", "churn_prevention", "proactive_cs"]
+    },
+    {
+      "title": "The Customer Success Economy",
+      "author": "Nick Mehta & Allison Pickens",
+      "year": 2020,
+      "isbn13": "978-1119572763",
+      "key_contribution": "CS as a company-wide strategy, not just a department. Covers CS-driven growth, expansion, and org design.",
+      "cs_topics": ["expansion", "org_design", "cs_strategy"]
+    },
+    {
+      "title": "Onboarding Matters: How Successful Companies Transform New Customers Into Loyal Champions",
+      "author": "Donna Weber",
+      "year": 2021,
+      "isbn13": "978-1737459804",
+      "key_contribution": "Orchestrated onboarding framework with stage gates, milestones, and handoff design.",
+      "cs_topics": ["onboarding", "activation", "time_to_value"]
+    },
+    {
+      "title": "The Effortless Experience",
+      "author": "Matthew Dixon, Nick Toman, Rick DeLisi",
+      "year": 2013,
+      "isbn13": "978-1591845812",
+      "key_contribution": "Reducing customer effort predicts loyalty better than delight. Support should be easy, not wow.",
+      "cs_topics": ["support", "customer_effort", "loyalty"]
+    },
+    {
+      "title": "Farm Don't Hunt: The Definitive Guide to Customer Success",
+      "author": "Guy Nirpaz & Fernando Pizarro",
+      "year": 2016,
+      "isbn13": "978-0692620939",
+      "key_contribution": "Shift from hunting new logos to farming existing customers for expansion and retention.",
+      "cs_topics": ["expansion", "retention", "nrr"]
+    }
+  ],
+  "tools": {
+    "cs_platforms": [
+      {
+        "name": "Gainsight",
+        "url": "https://gainsight.com",
+        "cost": "Enterprise pricing (~$2,500+/user/yr)",
+        "description": "Enterprise CS platform: health scoring, playbooks, journey orchestration, ML-based predictions."
+      },
+      {
+        "name": "Vitally",
+        "url": "https://vitally.io",
+        "cost": "From ~$150/user/mo",
+        "description": "Mid-market CS platform: health scores, automation, project management, productivity tools."
+      },
+      {
+        "name": "Totango",
+        "url": "https://totango.com",
+        "cost": "Free tier (Spark) / Enterprise pricing",
+        "description": "SuccessBlocs with templated CS workflows. Free tier for small teams."
+      },
+      {
+        "name": "Planhat",
+        "url": "https://planhat.com",
+        "cost": "Custom pricing",
+        "description": "CS + revenue management. Health scoring, playbooks, revenue tracking."
+      },
+      {
+        "name": "ChurnZero",
+        "url": "https://churnzero.com",
+        "cost": "Custom pricing",
+        "description": "Real-time SaaS CS platform with in-app engagement and health scoring."
+      }
+    ],
+    "support_help_desk": [
+      {
+        "name": "Intercom",
+        "url": "https://intercom.com",
+        "cost": "From ~$29/mo + resolution fees (Fin AI)",
+        "description": "AI-first customer service: chat, help center, ticketing, Fin AI agent."
+      },
+      {
+        "name": "Zendesk",
+        "url": "https://zendesk.com",
+        "cost": "From ~$19/agent/mo",
+        "description": "Full-featured help desk, ticketing, knowledge base, AI features."
+      },
+      {
+        "name": "Plain",
+        "url": "https://plain.com",
+        "cost": "From ~$39/user/mo",
+        "description": "API-first support platform designed for B2B SaaS. Native Slack integration."
+      },
+      {
+        "name": "Linear (for engineering escalation)",
+        "url": "https://linear.app",
+        "cost": "Free tier / From ~$8/user/mo",
+        "description": "Issue tracking for engineering. Use for bug escalation from support."
+      }
+    ],
+    "surveys_and_feedback": [
+      {
+        "name": "Delighted",
+        "url": "https://delighted.com",
+        "cost": "Free tier / From ~$224/mo",
+        "description": "NPS, CSAT, CES surveys. Simple setup, good for early-stage."
+      },
+      {
+        "name": "CustomerGauge",
+        "url": "https://customergauge.com",
+        "cost": "Enterprise pricing",
+        "description": "B2B NPS and VoC platform. Account-level feedback, revenue-linked NPS."
+      },
+      {
+        "name": "Productboard",
+        "url": "https://productboard.com",
+        "cost": "From ~$20/user/mo",
+        "description": "Feature request management and customer feedback aggregation for product teams."
+      }
+    ],
+    "product_analytics": [
+      {
+        "name": "PostHog",
+        "url": "https://posthog.com",
+        "cost": "Free (generous cloud tier)",
+        "description": "Open-source product analytics. Usage tracking for health scoring signals."
+      },
+      {
+        "name": "Mixpanel",
+        "url": "https://mixpanel.com",
+        "cost": "Free tier / From ~$20/mo",
+        "description": "Event-based analytics. Track activation and retention cohorts."
+      },
+      {
+        "name": "Amplitude",
+        "url": "https://amplitude.com",
+        "cost": "Free tier / Growth from ~$49/mo",
+        "description": "Product analytics with behavioral cohorting and experimentation."
+      }
+    ]
+  },
+  "benchmark_sources": [
+    {
+      "name": "Optifai NRR Benchmarks",
+      "url": "https://optif.ai/learn/questions/b2b-saas-net-revenue-retention-benchmark/",
+      "description": "NRR by segment (N=939, 2026): Enterprise 118%, Mid-Market 108%, SMB 97%."
+    },
+    {
+      "name": "ChartMogul SaaS Benchmarks",
+      "url": "https://chartmogul.com",
+      "description": "Retention, churn, and growth benchmarks from 2,100+ SaaS companies."
+    },
+    {
+      "name": "Paddle / ProfitWell SaaS Market Report",
+      "url": "https://paddle.com",
+      "description": "Quarterly SaaS market data: churn trends, NRR, growth rates (Q4 2024)."
+    },
+    {
+      "name": "McKinsey NRR Analysis",
+      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-net-revenue-retention-advantage-driving-success-in-b2b-tech",
+      "description": "Top quartile NRR = 24x valuation multiple vs 5x for bottom quartile (Q1 2019–Q4 2024)."
+    },
+    {
+      "name": "SaaS Capital",
+      "url": "https://www.saas-capital.com",
+      "description": "Self-funded SaaS benchmarks: 104% median NRR, 92% gross retention."
+    },
+    {
+      "name": "Vitally Churn Benchmarks",
+      "url": "https://www.vitally.io/post/saas-churn-benchmarks",
+      "description": "B2B SaaS churn rate benchmarks by segment and company stage (2025)."
+    }
+  ],
+  "communities": [
+    {
+      "name": "Customer Success Collective",
+      "url": "https://customersuccesscollective.com",
+      "description": "Community + resources for CS professionals. Touch model guides, templates."
+    },
+    {
+      "name": "Gain Grow Retain",
+      "url": "https://gaingrowretain.com",
+      "description": "CS community with podcast, events, and peer networking."
+    },
+    {
+      "name": "r/CustomerSuccess",
+      "url": "https://reddit.com/r/CustomerSuccess",
+      "description": "Reddit community for CS practitioners sharing tactics and questions."
+    }
+  ]
+}

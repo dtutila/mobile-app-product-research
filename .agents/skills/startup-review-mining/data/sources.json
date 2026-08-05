@@ -1,0 +1,255 @@
+{
+  "metadata": {
+    "title": "Startup Review Mining Resources",
+    "version": "1.0",
+    "compiled_date": "2026-03-07",
+    "data_freshness_note": "Compiled from verified sources through early 2025. URLs and pricing should be periodically verified."
+  },
+  "books": [
+    {
+      "title": "Competing Against Luck",
+      "author": "Clayton Christensen, Taddy Hall, Karen Dillon, David Duncan",
+      "year": 2016,
+      "isbn13": "978-0062435613",
+      "key_contribution": "Jobs-to-be-Done theory for understanding why customers hire/fire products.",
+      "review_mining_use": "switching_triggers, pain_categorization"
+    },
+    {
+      "title": "Demand-Side Sales 101",
+      "author": "Bob Moesta",
+      "year": 2020,
+      "isbn13": "978-1544523378",
+      "key_contribution": "Four Forces of Progress model for understanding switching behavior.",
+      "review_mining_use": "switching_triggers"
+    },
+    {
+      "title": "Obviously Awesome",
+      "author": "April Dunford",
+      "year": 2019,
+      "isbn13": "978-1999023003",
+      "key_contribution": "Positioning framework grounded in competitive alternatives and customer pain.",
+      "review_mining_use": "competitor_comparison, opportunity_mapping"
+    },
+    {
+      "title": "Continuous Discovery Habits",
+      "author": "Teresa Torres",
+      "year": 2021,
+      "isbn13": "978-1736633304",
+      "key_contribution": "Opportunity Solution Trees for connecting customer pain to product experiments.",
+      "review_mining_use": "opportunity_mapping, experiment_design"
+    },
+    {
+      "title": "Inspired",
+      "author": "Marty Cagan",
+      "year": 2018,
+      "isbn13": "978-1119387503",
+      "key_contribution": "Discovery techniques for validating product opportunities before building.",
+      "review_mining_use": "opportunity_mapping"
+    },
+    {
+      "title": "Testing Business Ideas",
+      "author": "David J. Bland & Alexander Osterwalder",
+      "year": 2019,
+      "isbn13": "978-1119551447",
+      "key_contribution": "44 experiment patterns for validating desirability, viability, feasibility.",
+      "review_mining_use": "experiment_design"
+    },
+    {
+      "title": "Sentiment Analysis and Opinion Mining",
+      "author": "Bing Liu",
+      "year": 2012,
+      "isbn13": "978-1608458844",
+      "key_contribution": "Foundational text on aspect-based sentiment analysis and opinion mining.",
+      "review_mining_use": "sentiment_analysis"
+    }
+  ],
+  "review_platforms": {
+    "b2b": [
+      {
+        "name": "G2",
+        "url": "https://g2.com",
+        "cost": "Free browsing / Vendor plans from ~$10K/yr",
+        "review_format": "Star rating, pros/cons, problems solved, segment data",
+        "strengths": "Largest B2B review volume, LinkedIn-verified, segment filtering",
+        "biases": "Gift card incentives ($25 typical) skew positive",
+        "api": "Vendor API for listed products",
+        "review_mining_use": "Primary B2B source for pain extraction and competitor comparison"
+      },
+      {
+        "name": "Capterra",
+        "url": "https://capterra.com",
+        "cost": "Free browsing",
+        "review_format": "Overall + sub-ratings (ease of use, support, value), pros/cons, switching reasons",
+        "strengths": "Explicit 'reasons for switching' field, owned by Gartner, LinkedIn verification",
+        "biases": "Less incentive-driven than G2; moderate volume",
+        "api": "No public API",
+        "review_mining_use": "Switching trigger extraction, ease-of-use pain"
+      },
+      {
+        "name": "TrustRadius",
+        "url": "https://trustradius.com",
+        "cost": "Free browsing",
+        "review_format": "trScore (1-10), multi-section detailed review, improvement suggestions",
+        "strengths": "Strict moderation (~52% publish rate 2024), long-form reviews, no incentive bias",
+        "biases": "Smaller sample size due to strict moderation",
+        "api": "Vendor portal for listed products",
+        "review_mining_use": "High-quality B2B pain data, enterprise segment"
+      },
+      {
+        "name": "Gartner Peer Insights",
+        "url": "https://gartner.com/reviews",
+        "cost": "Free browsing / Gartner subscription for full access",
+        "review_format": "Star rating, detailed pros/cons, vendor response",
+        "strengths": "Enterprise buyer focus, rigorous verification",
+        "biases": "Enterprise skew, smaller volume",
+        "review_mining_use": "Enterprise pain points, $100K+ deal segment"
+      }
+    ],
+    "b2c": [
+      {
+        "name": "Apple App Store",
+        "url": "https://apps.apple.com",
+        "cost": "Free",
+        "review_format": "Star rating (1-5), title, body, app version",
+        "strengths": "High volume, version-tagged, 'most helpful' sorting",
+        "biases": "SKStoreReviewController prompt timing skews positive",
+        "api": "App Store Connect API (own app), RSS feed (public)",
+        "review_mining_use": "B2C app pain, version-specific regression detection"
+      },
+      {
+        "name": "Google Play Store",
+        "url": "https://play.google.com",
+        "cost": "Free",
+        "review_format": "Star rating (1-5), body, device info, app version",
+        "strengths": "Device metadata, built-in sentiment (Play Console)",
+        "biases": "Device fragmentation = more hardware-specific noise",
+        "api": "Google Play Developer API (own app)",
+        "review_mining_use": "B2C app pain, device-specific issues"
+      }
+    ],
+    "community": [
+      {
+        "name": "Reddit",
+        "url": "https://reddit.com",
+        "cost": "Free",
+        "key_subreddits": ["r/SaaS", "r/startups", "r/Entrepreneur", "r/smallbusiness", "r/selfhosted"],
+        "search_tip": "site:reddit.com \"[product]\" OR use Reddit search within subreddit",
+        "biases": "Tech-savvy vocal minority, negativity amplification via upvotes",
+        "review_mining_use": "Unfiltered pain signals, alternative comparisons, switching discussions"
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com",
+        "search_url": "https://hn.algolia.com",
+        "cost": "Free",
+        "biases": "Developer/founder skew, strong open-source and privacy preferences",
+        "review_mining_use": "Technical pain, developer tool feedback, launch reactions"
+      },
+      {
+        "name": "Product Hunt",
+        "url": "https://producthunt.com",
+        "cost": "Free",
+        "biases": "Early adopter supportive tone, launch-day honeymoon effect",
+        "review_mining_use": "First impressions, feature requests in launch comments"
+      }
+    ],
+    "issue_trackers": [
+      {
+        "name": "GitHub Issues",
+        "url": "https://github.com",
+        "cost": "Free",
+        "review_mining_use": "Developer pain, bug severity via reactions, feature request prioritization"
+      }
+    ]
+  },
+  "tools": {
+    "review_aggregation": [
+      {
+        "name": "AppFollow",
+        "url": "https://appfollow.io",
+        "cost": "From ~$111/mo",
+        "description": "App store review monitoring, sentiment analysis, competitor tracking."
+      },
+      {
+        "name": "AppBot",
+        "url": "https://appbot.co",
+        "cost": "From ~$49/mo",
+        "description": "App review analytics with sentiment and topic analysis."
+      },
+      {
+        "name": "data.ai (formerly App Annie)",
+        "url": "https://data.ai",
+        "cost": "Free tier / Enterprise pricing",
+        "description": "App market data, downloads, revenue, reviews."
+      }
+    ],
+    "research_repositories": [
+      {
+        "name": "Dovetail",
+        "url": "https://dovetailapp.com",
+        "cost": "Free tier / From ~$29/mo",
+        "description": "Research repository with tagging, highlighting, and insight management."
+      },
+      {
+        "name": "Notably",
+        "url": "https://notably.ai",
+        "cost": "From ~$25/mo",
+        "description": "AI-powered research analysis and synthesis."
+      }
+    ],
+    "social_listening": [
+      {
+        "name": "GummySearch",
+        "url": "https://gummysearch.com",
+        "cost": "From ~$29/mo",
+        "description": "Reddit audience research for pain points and market signals."
+      },
+      {
+        "name": "SparkToro",
+        "url": "https://sparktoro.com",
+        "cost": "Free (limited) / From ~$50/mo",
+        "description": "Audience research: what your target reads, follows, and discusses."
+      }
+    ]
+  },
+  "compliance": {
+    "ftc_reviews_rule": {
+      "name": "FTC Rule on Consumer Reviews and Testimonials",
+      "effective_date": "2024-10-21",
+      "cfr": "16 CFR Part 465",
+      "url": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+      "key_provisions": [
+        "Prohibits fake reviews, AI-generated reviews, and review buying/selling",
+        "Prohibits suppressing negative reviews through threats or intimidation",
+        "Prohibits misrepresenting that reviews are independent when incentivized",
+        "Civil penalties for knowing violations"
+      ],
+      "implications_for_mining": "Do not use mined reviews as testimonials without disclosure. Do not suppress negative reviews. Do not generate fake reviews for competitive purposes."
+    },
+    "platform_tos": {
+      "note": "Always check platform Terms of Service before scraping. Prefer official APIs/exports. Respect rate limits and robots.txt.",
+      "g2_tos": "https://legal.g2.com/terms-of-use",
+      "capterra_tos": "https://www.capterra.com/legal/terms-of-use"
+    }
+  },
+  "academic_references": [
+    {
+      "citation": "Lee et al. (2023). Painsight: An Extendable Opinion Mining Framework for Detecting Pain Points Based on Online Customer Reviews. arXiv:2306.02043",
+      "url": "https://arxiv.org/abs/2306.02043",
+      "relevance": "LLM-based pain point extraction from reviews using topic modeling and attribution scores"
+    },
+    {
+      "citation": "Braun & Clarke (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77-101.",
+      "relevance": "Foundational thematic coding methodology applicable to review taxonomy building"
+    },
+    {
+      "citation": "Guest, Bunce & Johnson (2006). How many interviews are enough? Field Methods, 18(1).",
+      "relevance": "92% of themes emerge in first 12 interviews; basis for sampling guidance"
+    },
+    {
+      "citation": "Apple Machine Learning Research (2024). An LLM-Based Approach to Review Summarization on the App Store.",
+      "url": "https://machinelearning.apple.com/research/app-store-review",
+      "relevance": "Production-scale approach to app review summarization using LLMs"
+    }
+  ]
+}

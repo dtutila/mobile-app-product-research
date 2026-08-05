@@ -1,0 +1,212 @@
+{
+  "version": "2026-03-07",
+  "method": "Cross-validated public sources; preference given to official product docs, standards bodies, and primary vendor documentation.",
+  "topics": {
+    "discovery_and_pipeline": [
+      {
+        "title": "What are the Stages of a Sales Pipeline?",
+        "publisher": "Salesforce",
+        "url": "https://www.salesforce.com/sales/pipeline/stages/",
+        "used_in": ["references/discovery-playbook.md", "references/demo-methodology.md"]
+      },
+      {
+        "title": "Sales Pipeline",
+        "publisher": "Salesforce",
+        "url": "https://www.salesforce.com/sales/pipeline/",
+        "used_in": ["references/qualification-and-deal-review.md", "references/demo-methodology.md"]
+      },
+      {
+        "title": "Sales Best Practices",
+        "publisher": "Salesforce",
+        "url": "https://www.salesforce.com/blog/sales-best-practices/",
+        "used_in": ["references/discovery-playbook.md", "references/objection-handling.md"]
+      }
+    ],
+    "qualification": [
+      {
+        "title": "How I use BANT to qualify prospects",
+        "publisher": "HubSpot",
+        "url": "https://blog.hubspot.com/sales/bant",
+        "used_in": ["references/discovery-playbook.md", "references/qualification-and-deal-review.md"]
+      },
+      {
+        "title": "GPCT Sales Qualification Framework",
+        "publisher": "HubSpot",
+        "url": "https://blog.hubspot.com/sales/gpct-sales-qualification",
+        "used_in": ["references/qualification-and-deal-review.md"]
+      },
+      {
+        "title": "MEDDIC Sales Methodology",
+        "publisher": "MEDDICC",
+        "url": "https://meddicc.com/meddpicc-sales-methodology-and-process",
+        "used_in": ["references/discovery-playbook.md", "references/qualification-and-deal-review.md"]
+      }
+    ],
+    "objection_handling": [
+      {
+        "title": "Objection Handling: 44 Common Sales Objections & How to Respond",
+        "publisher": "HubSpot",
+        "url": "https://blog.hubspot.com/sales/handling-common-sales-objections",
+        "used_in": ["references/objection-handling.md"]
+      },
+      {
+        "title": "8 Common Sales Objections During Prospecting",
+        "publisher": "HubSpot",
+        "url": "https://blog.hubspot.com/sales/the-5-most-common-objections-during-prospecting-and-how-to-overcome-them",
+        "used_in": ["references/objection-handling.md"]
+      }
+    ],
+    "negotiation_procurement_security": [
+      {
+        "title": "NIST SP 800-171 Rev. 3",
+        "publisher": "NIST",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/final",
+        "used_in": ["references/negotiation-and-procurement.md"]
+      },
+      {
+        "title": "SOC 2 Trust Services Criteria Overview",
+        "publisher": "AICPA",
+        "url": "https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2",
+        "used_in": ["references/negotiation-and-procurement.md"]
+      },
+      {
+        "title": "Contracts (controllers and processors)",
+        "publisher": "ICO",
+        "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/contracts/",
+        "used_in": ["references/negotiation-and-procurement.md"]
+      },
+      {
+        "title": "Article 28 (Processor)",
+        "publisher": "EDPB",
+        "url": "https://www.edpb.europa.eu/gdpr-articles/article-28-processor_en",
+        "used_in": ["references/negotiation-and-procurement.md"]
+      },
+      {
+        "title": "CAIQ Resources",
+        "publisher": "Cloud Security Alliance",
+        "url": "https://cloudsecurityalliance.org/research/topics/caiq/",
+        "used_in": ["references/negotiation-and-procurement.md"]
+      }
+    ],
+    "bd_and_partnering": [
+      {
+        "title": "Co-sell with Microsoft sales teams and partners overview",
+        "publisher": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/partner-center/referrals/co-sell-overview",
+        "used_in": ["references/bd-execution-playbook.md"]
+      },
+      {
+        "title": "Co-sell requirements",
+        "publisher": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/partner-center/referrals/co-sell-requirements",
+        "used_in": ["references/bd-execution-playbook.md"]
+      },
+      {
+        "title": "Manage co-sell opportunities",
+        "publisher": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/partner-center/referrals/manage-co-sell-opportunities",
+        "used_in": ["references/bd-execution-playbook.md"]
+      },
+      {
+        "title": "Co-sell with AWS",
+        "publisher": "AWS",
+        "url": "https://aws.amazon.com/partners/co-sell-with-aws/",
+        "used_in": ["references/bd-execution-playbook.md"]
+      },
+      {
+        "title": "Google Cloud Partner Advantage",
+        "publisher": "Google Cloud",
+        "url": "https://cloud.google.com/partners/",
+        "used_in": ["references/bd-execution-playbook.md"]
+      }
+    ],
+    "forecasting_and_crm": [
+      {
+        "title": "Set up and manage object pipelines",
+        "publisher": "HubSpot",
+        "url": "https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines",
+        "used_in": ["references/crm-pipeline-setup.md", "references/sales-metrics-and-forecasting.md"]
+      },
+      {
+        "title": "Set up rules for object pipelines",
+        "publisher": "HubSpot",
+        "url": "https://knowledge.hubspot.com/object-settings/set-up-pipeline-rules",
+        "used_in": ["references/crm-pipeline-setup.md"]
+      },
+      {
+        "title": "HubSpot default deal properties",
+        "publisher": "HubSpot",
+        "url": "https://knowledge.hubspot.com/properties/hubspots-default-deal-properties",
+        "used_in": ["references/crm-pipeline-setup.md"]
+      },
+      {
+        "title": "Set up the forecast tool",
+        "publisher": "HubSpot",
+        "url": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool",
+        "used_in": ["references/sales-metrics-and-forecasting.md"]
+      },
+      {
+        "title": "Use the forecast tool",
+        "publisher": "HubSpot",
+        "url": "https://knowledge.hubspot.com/forecast/use-the-forecast-tool",
+        "used_in": ["references/sales-metrics-and-forecasting.md"]
+      },
+      {
+        "title": "Configure Sales Forecasting in Salesforce",
+        "publisher": "Salesforce Trailhead",
+        "url": "https://trailhead.salesforce.com/de/content/learn/modules/sales-forecasting/configure-sales-forecasting-in-salesforce",
+        "used_in": ["references/sales-metrics-and-forecasting.md"]
+      },
+      {
+        "title": "Forecasting Models",
+        "publisher": "Salesforce",
+        "url": "https://www.salesforce.com/sales/analytics/forecasting-models/",
+        "used_in": ["references/sales-metrics-and-forecasting.md"]
+      },
+      {
+        "title": "Customize Opportunity Stages",
+        "publisher": "Salesforce Trailhead",
+        "url": "https://trailhead.salesforce.com/content/learn/projects/customize-a-sales-path-for-your-team/customize-opportunity-stages",
+        "used_in": ["references/crm-pipeline-setup.md"]
+      }
+    ],
+    "demo_and_enablement": [
+      {
+        "title": "How to Deliver the Perfect Product Demo",
+        "publisher": "HubSpot",
+        "url": "https://blog.hubspot.com/sales/product-demo",
+        "used_in": ["references/demo-methodology.md"]
+      },
+      {
+        "title": "Sales Demo Tips Backed by Data",
+        "publisher": "Gong",
+        "url": "https://www.gong.io/blog/sales-demos",
+        "used_in": ["references/demo-methodology.md"]
+      },
+      {
+        "title": "What is Sales Enablement?",
+        "publisher": "Salesforce",
+        "url": "https://www.salesforce.com/sales/enablement/what-is-sales-enablement/",
+        "used_in": ["references/sales-enablement-content.md"]
+      },
+      {
+        "title": "Sales Enablement",
+        "publisher": "Salesforce",
+        "url": "https://www.salesforce.com/sales/enablement/",
+        "used_in": ["references/sales-enablement-content.md"]
+      },
+      {
+        "title": "Sales Enablement Tools",
+        "publisher": "Salesforce",
+        "url": "https://www.salesforce.com/sales/enablement/sales-enablement-tools/",
+        "used_in": ["references/sales-enablement-content.md"]
+      }
+    ]
+  },
+  "validated_on": "2026-03-07",
+  "validation_notes": [
+    "Where possible, process guidance is sourced from official docs (Microsoft, AWS, Google Cloud, HubSpot, Salesforce).",
+    "Security/procurement expectations are grounded in standards/regulatory sources (NIST, AICPA, ICO, EDPB, CSA).",
+    "Framework-heavy topics (BANT, MEDDICC, objection handling, demos) were cross-checked against multiple vendor publications."
+  ]
+}

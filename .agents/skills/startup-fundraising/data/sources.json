@@ -1,0 +1,27 @@
+{
+  "version": "2026-03-07",
+  "validated_on": "2026-03-07",
+  "method": "Primary legal/regulatory and institutional sources prioritized; startup-operator references used for execution patterns.",
+  "sources": [
+    {"id":"yc-docs","title":"Y Combinator Documents","publisher":"Y Combinator","url":"https://www.ycombinator.com/documents","used_in":["references/term-sheets-and-diligence.md","references/safe-mechanics-guide.md","references/cap-table-management.md"],"validated":true},
+    {"id":"yc-safe-guide","title":"SAFE User Guide","publisher":"Y Combinator","url":"https://bookface-static.ycombinator.com/assets/ycdc/Website%20User%20Guide%20Feb%202023-26acf8cae0ad6985f37e4f8d16881f1914facae5f6f7c3bd27f1f14f9fd41f0d.pdf","used_in":["references/safe-mechanics-guide.md"],"validated":true},
+    {"id":"nvca-model-docs","title":"NVCA Model Legal Documents","publisher":"NVCA","url":"https://nvca.org/model-legal-documents/","used_in":["references/term-sheets-and-diligence.md","references/valuation-negotiation.md"],"validated":true},
+    {"id":"sec-exempt-offerings","title":"SEC Exempt Offerings FAQs","publisher":"U.S. SEC","url":"https://www.sec.gov/resources-small-businesses/exempt-offerings/frequently-asked-questions-about-exempt-offerings","used_in":["references/term-sheets-and-diligence.md"],"validated":true},
+    {"id":"sec-form-d","title":"SEC Form D Filing Resources","publisher":"U.S. SEC","url":"https://www.sec.gov/smallbusiness/exemptofferings/fd","used_in":["references/post-investment-operations.md"],"validated":true},
+    {"id":"irs-409a","title":"IRS Nonqualified Deferred Compensation Plans","publisher":"IRS","url":"https://www.irs.gov/retirement-plans/nonqualified-deferred-compensation-plans","used_in":["references/post-investment-operations.md"],"validated":true},
+    {"id":"yc-pitch-deck","title":"How to Build Your Seed Round Pitch Deck","publisher":"Y Combinator","url":"https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck","used_in":["references/pitch-narrative-design.md"],"validated":true},
+    {"id":"sequoia-business-plan","title":"Writing a Business Plan","publisher":"Sequoia Capital","url":"https://www.sequoiacap.com/article/writing-a-business-plan/","used_in":["references/pitch-narrative-design.md"],"validated":true},
+    {"id":"crunchbase-about","title":"Crunchbase","publisher":"Crunchbase","url":"https://about.crunchbase.com/","used_in":["references/investor-targeting-and-crm.md"],"validated":true},
+    {"id":"pitchbook-resources","title":"PitchBook Resources","publisher":"PitchBook","url":"https://pitchbook.com/resources","used_in":["references/investor-targeting-and-crm.md"],"validated":true},
+    {"id":"nfx-signal","title":"Signal by NFX","publisher":"NFX","url":"https://signal.nfx.com/","used_in":["references/investor-targeting-and-crm.md"],"validated":true},
+    {"id":"carta-dilution","title":"Startup Dilution Guide","publisher":"Carta","url":"https://carta.com/learn/startups/equity/dilution/","used_in":["references/valuation-negotiation.md"],"validated":true},
+    {"id":"carta-cap-table","title":"Cap Table Resources","publisher":"Carta","url":"https://carta.com/learn/equity-management/cap-table/","used_in":["references/cap-table-management.md"],"validated":true},
+    {"id":"yc-investor-update","title":"How to Write a Great Investor Update","publisher":"Y Combinator","url":"https://www.ycombinator.com/library/4F-how-to-write-a-great-investor-update","used_in":["references/investor-update-template.md"],"validated":true},
+    {"id":"firstround-review","title":"First Round Review","publisher":"First Round","url":"https://review.firstround.com/","used_in":["references/investor-update-template.md"],"validated":true}
+  ],
+  "validation_notes": [
+    "References are kept concise and split by topic for lazy loading.",
+    "Cross-skill reuse is preferred where templates already exist.",
+    "Sources validated on 2026-03-07."
+  ]
+}

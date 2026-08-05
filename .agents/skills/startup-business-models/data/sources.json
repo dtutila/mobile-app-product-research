@@ -1,0 +1,34 @@
+{
+  "business_model_resources": [
+    {
+      "name": "Lenny's Newsletter (Pricing Deep Dives)",
+      "url": "https://www.lennysnewsletter.com/",
+      "description": "Comprehensive data on SaaS benchmarks, pricing models, and growth loops."
+    },
+    {
+      "name": "Bessemer Venture Partners (SaaS Benchmarks)",
+      "url": "https://www.bvp.com/atlas",
+      "description": "Annual 'State of the Cloud' reports with elite efficiency and growth targets."
+    },
+    {
+      "name": "OpenView (Usage-Based Pricing Report)",
+      "url": "https://openviewpartners.com/expansion/",
+      "description": "Industry-leading research on UBP and credit-based models."
+    },
+    {
+      "name": "ProfitWell (Pricing Strategy)",
+      "url": "https://www.profitwell.com/recur/all",
+      "description": "Willingness-to-pay research and retention benchmarking."
+    },
+    {
+      "name": "ChartMogul (SaaS Benchmarks)",
+      "url": "https://chartmogul.com/reports/saas-benchmarks/",
+      "description": "Real-time cohort data on MRR growth, churn, and ARPA."
+    },
+    {
+      "name": "A16Z (Marketplace 100)",
+      "url": "https://a16z.com/marketplace-100/",
+      "description": "Insights into the fastest-growing consumer marketplaces and their economics."
+    }
+  ]
+}

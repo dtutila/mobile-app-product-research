@@ -1,0 +1,628 @@
+{
+  "metadata": {
+    "title": "Startup Idea Validation Resources",
+    "version": "1.0",
+    "compiled_date": "2026-03-07",
+    "data_freshness_note": "Compiled from verified sources through early 2025. URLs and pricing should be periodically verified."
+  },
+  "books": [
+    {
+      "title": "The Mom Test",
+      "author": "Rob Fitzpatrick",
+      "year": 2013,
+      "isbn13": "978-1492180746",
+      "key_contribution": "Customer interview technique that extracts reliable signal by focusing on past behavior, not opinions.",
+      "validation_phase": "customer_discovery"
+    },
+    {
+      "title": "Running Lean",
+      "author": "Ash Maurya",
+      "year": 2022,
+      "edition": "3rd",
+      "isbn13": "978-1449305178",
+      "key_contribution": "Lean Canvas and systematic process for iterating from Plan A to a plan that works.",
+      "validation_phase": "full_lifecycle"
+    },
+    {
+      "title": "The Lean Startup",
+      "author": "Eric Ries",
+      "year": 2011,
+      "isbn13": "978-0307887894",
+      "key_contribution": "Build-Measure-Learn loop, MVP concept, validated learning, innovation accounting.",
+      "validation_phase": "full_lifecycle"
+    },
+    {
+      "title": "Testing Business Ideas",
+      "author": "David J. Bland & Alexander Osterwalder",
+      "year": 2019,
+      "isbn13": "978-1119551447",
+      "key_contribution": "44 experiment patterns for reducing desirability, viability, and feasibility risk.",
+      "validation_phase": "experiment_design"
+    },
+    {
+      "title": "Sprint",
+      "author": "Jake Knapp, John Zeratsky, Braden Kowitz",
+      "year": 2016,
+      "isbn13": "978-0593076118",
+      "key_contribution": "5-day design sprint process for rapid prototyping and user testing.",
+      "validation_phase": "prototyping_and_testing"
+    },
+    {
+      "title": "Zero to One",
+      "author": "Peter Thiel with Blake Masters",
+      "year": 2014,
+      "isbn13": "978-0804139298",
+      "key_contribution": "Contrarian thinking about monopolies and the 10x rule for competitive advantage.",
+      "validation_phase": "idea_generation"
+    },
+    {
+      "title": "7 Powers",
+      "author": "Hamilton Helmer",
+      "year": 2016,
+      "isbn13": "978-0998116303",
+      "key_contribution": "7 sources of durable competitive advantage for assessing moat and defensibility.",
+      "validation_phase": "strategy_validation"
+    },
+    {
+      "title": "Lean Analytics",
+      "author": "Alistair Croll & Benjamin Yoskovitz",
+      "year": 2013,
+      "isbn13": "978-1449335670",
+      "key_contribution": "One Metric That Matters concept and analytics stages by business model.",
+      "validation_phase": "metrics_and_measurement"
+    },
+    {
+      "title": "The Four Steps to the Epiphany",
+      "author": "Steve Blank",
+      "year": 2020,
+      "edition": "2nd",
+      "isbn13": "978-1119690351",
+      "key_contribution": "Customer Development methodology: Discovery, Validation, Creation, Building.",
+      "validation_phase": "customer_development"
+    },
+    {
+      "title": "Value Proposition Design",
+      "author": "Alexander Osterwalder, Yves Pigneur, Greg Bernarda, Alan Smith",
+      "year": 2014,
+      "isbn13": "978-1118968055",
+      "key_contribution": "Value Proposition Canvas for achieving product-market fit.",
+      "validation_phase": "value_proposition"
+    },
+    {
+      "title": "Talking to Humans",
+      "author": "Giff Constable",
+      "year": 2014,
+      "isbn13": "978-0990800927",
+      "key_contribution": "Short practical primer on customer discovery interviews.",
+      "validation_phase": "customer_discovery"
+    },
+    {
+      "title": "Competing Against Luck",
+      "author": "Clayton Christensen, Taddy Hall, Karen Dillon, David Duncan",
+      "year": 2016,
+      "isbn13": "978-0062435613",
+      "key_contribution": "Jobs-to-be-Done theory applied to innovation and product development.",
+      "validation_phase": "customer_discovery"
+    },
+    {
+      "title": "The Cold Start Problem",
+      "author": "Andrew Chen",
+      "year": 2021,
+      "isbn13": "978-0062969743",
+      "key_contribution": "Network effects and marketplace dynamics for building and scaling platforms.",
+      "validation_phase": "strategy_validation"
+    },
+    {
+      "title": "Monetizing Innovation",
+      "author": "Madhavan Ramanujam & Georg Tacke",
+      "year": 2016,
+      "isbn13": "978-1119240860",
+      "key_contribution": "Pricing research and willingness-to-pay validation methodology.",
+      "validation_phase": "pricing_validation"
+    }
+  ],
+  "online_tools": {
+    "landing_page_builders": [
+      {
+        "name": "Carrd",
+        "url": "https://carrd.co",
+        "pricing": "Free (3 sites) / Pro from $19/yr",
+        "description": "Ultra-simple one-page site builder for quick validation landing pages.",
+        "validation_use": "Smoke test landing pages, waitlist collection"
+      },
+      {
+        "name": "Unbounce",
+        "url": "https://unbounce.com",
+        "pricing": "From ~$99/mo",
+        "description": "Purpose-built landing page platform with A/B testing and smart traffic routing.",
+        "validation_use": "High-conversion landing page experiments, message testing"
+      },
+      {
+        "name": "Webflow",
+        "url": "https://webflow.com",
+        "pricing": "Free tier / Paid from ~$14/mo",
+        "description": "Visual web development platform with CMS capabilities.",
+        "validation_use": "Polished validation sites, content-heavy pages"
+      },
+      {
+        "name": "Framer",
+        "url": "https://framer.com",
+        "pricing": "Free tier / Paid from ~$5/mo",
+        "description": "Design-to-code website builder with modern templates.",
+        "validation_use": "High-design landing pages for premium positioning tests"
+      },
+      {
+        "name": "Typedream",
+        "url": "https://typedream.com",
+        "pricing": "Free tier / Paid from ~$15/mo",
+        "description": "No-code website builder with Notion-like editing.",
+        "validation_use": "Quick startup landing pages for non-technical founders"
+      }
+    ],
+    "survey_tools": [
+      {
+        "name": "Typeform",
+        "url": "https://typeform.com",
+        "pricing": "Free (10 responses/mo) / Paid from ~$25/mo",
+        "description": "Conversational form builder with high completion rates.",
+        "validation_use": "Customer discovery surveys, WTP research"
+      },
+      {
+        "name": "Google Forms",
+        "url": "https://docs.google.com/forms",
+        "pricing": "Free",
+        "description": "Simple form builder with unlimited responses, integrates with Sheets.",
+        "validation_use": "Quick validation surveys, data collection"
+      },
+      {
+        "name": "Tally",
+        "url": "https://tally.so",
+        "pricing": "Free (unlimited forms/responses) / Paid from ~$29/mo",
+        "description": "Notion-like form builder with generous free tier.",
+        "validation_use": "Unlimited free survey responses for early-stage validation"
+      }
+    ],
+    "analytics": [
+      {
+        "name": "Google Analytics 4",
+        "url": "https://analytics.google.com",
+        "pricing": "Free",
+        "description": "Industry-standard web analytics platform.",
+        "validation_use": "Track visitor behavior and conversion on validation pages"
+      },
+      {
+        "name": "Hotjar",
+        "url": "https://hotjar.com",
+        "pricing": "Free (35 sessions/day) / Paid from ~$32/mo",
+        "description": "Heatmaps, session recordings, and feedback polls.",
+        "validation_use": "Understand how users interact with validation pages"
+      },
+      {
+        "name": "Mixpanel",
+        "url": "https://mixpanel.com",
+        "pricing": "Free (20M events/mo) / Paid from ~$20/mo",
+        "description": "Product analytics focused on user behavior and funnels.",
+        "validation_use": "Track validation metrics, conversion funnels, retention"
+      },
+      {
+        "name": "PostHog",
+        "url": "https://posthog.com",
+        "pricing": "Free self-hosted / Cloud free tier (1M events/mo)",
+        "description": "Open-source product analytics with session recording, feature flags, A/B testing.",
+        "validation_use": "All-in-one analytics and experimentation for startups"
+      },
+      {
+        "name": "Microsoft Clarity",
+        "url": "https://clarity.microsoft.com",
+        "pricing": "Free",
+        "description": "Free heatmaps and session recordings.",
+        "validation_use": "Free alternative to Hotjar for behavioral analysis"
+      }
+    ],
+    "ab_testing": [
+      {
+        "name": "PostHog Experiments",
+        "url": "https://posthog.com/product/experimentation",
+        "pricing": "Included in PostHog free tier",
+        "description": "A/B testing built into PostHog's open-source platform.",
+        "validation_use": "Best free A/B testing option"
+      },
+      {
+        "name": "GrowthBook",
+        "url": "https://growthbook.io",
+        "pricing": "Free open-source / Cloud free tier",
+        "description": "Open-source A/B testing and feature flagging platform.",
+        "validation_use": "Free, self-hostable experimentation platform"
+      },
+      {
+        "name": "Statsig",
+        "url": "https://statsig.com",
+        "pricing": "Free (up to 1M events)",
+        "description": "Feature gates and experimentation with generous free tier.",
+        "validation_use": "Free-tier experimentation for early validation"
+      }
+    ],
+    "interview_tools": [
+      {
+        "name": "Grain",
+        "url": "https://grain.com",
+        "pricing": "Free tier / From ~$19/mo",
+        "description": "AI-powered video recording with automatic highlights and transcription.",
+        "validation_use": "Capture key moments from customer interviews"
+      },
+      {
+        "name": "Dovetail",
+        "url": "https://dovetailapp.com",
+        "pricing": "Free tier / From ~$29/mo",
+        "description": "Research repository and analysis platform.",
+        "validation_use": "Organize interview notes, tag themes, identify patterns"
+      },
+      {
+        "name": "Otter.ai",
+        "url": "https://otter.ai",
+        "pricing": "Free (300 min/mo) / From ~$16.99/mo",
+        "description": "AI transcription service for meetings and interviews.",
+        "validation_use": "Automatically transcribe customer interviews"
+      }
+    ],
+    "waitlist_tools": [
+      {
+        "name": "LaunchRock",
+        "url": "https://launchrock.com",
+        "pricing": "Free / Paid plans available",
+        "description": "Pre-launch landing page and waitlist builder.",
+        "validation_use": "Gauge interest before building"
+      },
+      {
+        "name": "Viral Loops",
+        "url": "https://viral-loops.com",
+        "pricing": "From ~$49/mo",
+        "description": "Referral marketing platform for viral waitlists.",
+        "validation_use": "Build refer-a-friend waitlist campaigns"
+      }
+    ],
+    "prototyping": [
+      {
+        "name": "Figma",
+        "url": "https://figma.com",
+        "pricing": "Free (3 projects) / From ~$12/mo per editor",
+        "description": "Industry-standard collaborative design and prototyping tool.",
+        "validation_use": "Build clickable prototypes for user testing"
+      },
+      {
+        "name": "Whimsical",
+        "url": "https://whimsical.com",
+        "pricing": "Free (limited) / From ~$10/mo",
+        "description": "Flowcharts, wireframes, mind maps, and docs.",
+        "validation_use": "Quick user flow mapping and low-fidelity wireframes"
+      },
+      {
+        "name": "Miro",
+        "url": "https://miro.com",
+        "pricing": "Free (3 boards) / From ~$8/mo",
+        "description": "Collaborative online whiteboard.",
+        "validation_use": "Affinity mapping, customer journey mapping, workshops"
+      }
+    ],
+    "market_research": [
+      {
+        "name": "Statista",
+        "url": "https://statista.com",
+        "pricing": "Limited free / From ~$199/mo",
+        "description": "Massive statistics database with market forecasts.",
+        "validation_use": "Quick market size data, industry trends"
+      },
+      {
+        "name": "Crunchbase",
+        "url": "https://crunchbase.com",
+        "pricing": "Free (limited) / Pro ~$49/mo",
+        "description": "Startup and company database tracking funding and acquisitions.",
+        "validation_use": "Competitive landscape mapping"
+      },
+      {
+        "name": "SimilarWeb",
+        "url": "https://similarweb.com",
+        "pricing": "Free (limited) / From ~$125/mo",
+        "description": "Website traffic and engagement data for any domain.",
+        "validation_use": "Estimate competitor traffic and audience overlap"
+      },
+      {
+        "name": "Google Trends",
+        "url": "https://trends.google.com",
+        "pricing": "Free",
+        "description": "Track search interest over time for any topic.",
+        "validation_use": "Validate growing/declining demand"
+      },
+      {
+        "name": "Exploding Topics",
+        "url": "https://explodingtopics.com",
+        "pricing": "Limited free / Pro from ~$39/mo",
+        "description": "Identifies rapidly growing topics before mainstream.",
+        "validation_use": "Timing validation for emerging opportunities"
+      }
+    ]
+  },
+  "frameworks": [
+    {
+      "name": "Lean Canvas",
+      "creator": "Ash Maurya",
+      "url": "https://leanstack.com/lean-canvas",
+      "description": "One-page business model adapted from BMC for startups."
+    },
+    {
+      "name": "Business Model Canvas",
+      "creator": "Alexander Osterwalder & Yves Pigneur",
+      "url": "https://strategyzer.com/business-model-canvas",
+      "description": "9-block framework for mapping complete business models."
+    },
+    {
+      "name": "Value Proposition Canvas",
+      "creator": "Alexander Osterwalder et al.",
+      "url": "https://strategyzer.com/library/the-value-proposition-canvas",
+      "description": "Maps customer jobs, pains, gains against product features."
+    },
+    {
+      "name": "Jobs To Be Done (JTBD)",
+      "creator": "Clayton Christensen, Tony Ulwick, Bob Moesta",
+      "url": "https://jobstobedone.org",
+      "description": "Framework focusing on the 'job' customers hire products to do."
+    },
+    {
+      "name": "Design Sprint",
+      "creator": "Jake Knapp (Google Ventures)",
+      "url": "https://designsprintkit.withgoogle.com",
+      "description": "5-day process: Map, Sketch, Decide, Prototype, Test."
+    },
+    {
+      "name": "Customer Development",
+      "creator": "Steve Blank",
+      "url": "https://steveblank.com",
+      "description": "Four-step framework for systematic customer learning."
+    },
+    {
+      "name": "Pretotyping",
+      "creator": "Alberto Savoia",
+      "url": "https://pretotyping.org",
+      "description": "Extremely fast, low-cost validation before even an MVP."
+    },
+    {
+      "name": "Assumption Mapping",
+      "creator": "David J. Bland",
+      "url": "https://precoil.com",
+      "description": "2x2 matrix prioritizing assumptions by importance vs evidence."
+    },
+    {
+      "name": "Opportunity Solution Tree",
+      "creator": "Teresa Torres",
+      "url": "https://producttalk.org",
+      "description": "Visual framework connecting outcomes to opportunities to experiments."
+    }
+  ],
+  "data_sources": {
+    "government": [
+      {
+        "name": "U.S. Census Bureau",
+        "url": "https://data.census.gov",
+        "pricing": "Free",
+        "description": "Demographic data, economic census, business counts.",
+        "validation_use": "TAM/SAM calculations for US markets"
+      },
+      {
+        "name": "Bureau of Labor Statistics",
+        "url": "https://bls.gov",
+        "pricing": "Free",
+        "description": "Employment, wages, industry output, price indices.",
+        "validation_use": "Labor market analysis, cost benchmarking"
+      },
+      {
+        "name": "SEC EDGAR",
+        "url": "https://sec.gov/edgar",
+        "pricing": "Free",
+        "description": "Public company filings (10-K, 10-Q, S-1).",
+        "validation_use": "Extract market data and business metrics from filings"
+      },
+      {
+        "name": "Federal Reserve FRED",
+        "url": "https://fred.stlouisfed.org",
+        "pricing": "Free",
+        "description": "800K+ economic data series.",
+        "validation_use": "Macroeconomic context for market validation"
+      },
+      {
+        "name": "World Bank Open Data",
+        "url": "https://data.worldbank.org",
+        "pricing": "Free",
+        "description": "Global development indicators.",
+        "validation_use": "International market sizing"
+      }
+    ],
+    "industry_reports": [
+      {
+        "name": "Gartner",
+        "url": "https://gartner.com",
+        "pricing": "Enterprise ($30K-100K+/yr)",
+        "description": "Technology research, Magic Quadrants, Hype Cycles."
+      },
+      {
+        "name": "Forrester",
+        "url": "https://forrester.com",
+        "pricing": "Enterprise ($25K-75K+/yr)",
+        "description": "Technology and market research, Forrester Wave reports."
+      },
+      {
+        "name": "McKinsey Global Institute",
+        "url": "https://mckinsey.com/mgi",
+        "pricing": "Free reports available",
+        "description": "Industry reports and global trend analysis."
+      },
+      {
+        "name": "IBISWorld",
+        "url": "https://ibisworld.com",
+        "pricing": "$1K-10K/yr",
+        "description": "US industry reports with market size and structure."
+      },
+      {
+        "name": "CB Insights",
+        "url": "https://cbinsights.com",
+        "pricing": "Enterprise ($5K-30K+/yr)",
+        "description": "Startup market maps, funding data, industry analysis."
+      }
+    ],
+    "review_platforms": [
+      {
+        "name": "G2",
+        "url": "https://g2.com",
+        "pricing": "Free browsing",
+        "description": "Software reviews and comparisons from verified users.",
+        "validation_use": "Understand pain points and feature gaps in existing solutions"
+      },
+      {
+        "name": "Capterra",
+        "url": "https://capterra.com",
+        "pricing": "Free browsing",
+        "description": "Software directory with user reviews.",
+        "validation_use": "Identify feature gaps and customer complaints"
+      },
+      {
+        "name": "TrustRadius",
+        "url": "https://trustradius.com",
+        "pricing": "Free browsing",
+        "description": "In-depth verified software reviews.",
+        "validation_use": "Enterprise buyer needs and pain points"
+      },
+      {
+        "name": "Product Hunt",
+        "url": "https://producthunt.com",
+        "pricing": "Free",
+        "description": "Daily curated product launches.",
+        "validation_use": "Discover similar solutions, gauge community reception"
+      }
+    ],
+    "social_listening": [
+      {
+        "name": "Reddit",
+        "url": "https://reddit.com",
+        "pricing": "Free",
+        "key_subreddits": ["r/startups", "r/SaaS", "r/Entrepreneur", "r/smallbusiness"],
+        "validation_use": "Unfiltered discussions about problems and existing solutions"
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com",
+        "search_url": "https://hn.algolia.com",
+        "pricing": "Free",
+        "validation_use": "Tech community discussions, product feedback"
+      },
+      {
+        "name": "SparkToro",
+        "url": "https://sparktoro.com",
+        "pricing": "Free (limited) / From ~$50/mo",
+        "description": "Audience research tool.",
+        "validation_use": "Discover what target audience reads and follows"
+      },
+      {
+        "name": "GummySearch",
+        "url": "https://gummysearch.com",
+        "pricing": "From ~$29/mo",
+        "description": "Reddit audience research tool for startup validation.",
+        "validation_use": "Monitor subreddits for pain points and market signals"
+      }
+    ]
+  },
+  "courses_and_communities": {
+    "courses": [
+      {
+        "name": "YC Startup School",
+        "url": "https://startupschool.org",
+        "provider": "Y Combinator",
+        "cost": "Free",
+        "description": "Free online program covering idea validation, talking to users, building MVPs."
+      },
+      {
+        "name": "Strategyzer Academy",
+        "url": "https://strategyzer.com/academy",
+        "provider": "Strategyzer",
+        "cost": "Paid",
+        "description": "Official courses on BMC, VPC, and Testing Business Ideas."
+      },
+      {
+        "name": "Continuous Discovery Habits",
+        "url": "https://producttalk.org",
+        "provider": "Teresa Torres",
+        "cost": "Paid (cohort-based)",
+        "description": "Opportunity solution trees and structured discovery."
+      },
+      {
+        "name": "Reforge",
+        "url": "https://reforge.com",
+        "provider": "Reforge",
+        "cost": "~$2,000+/yr",
+        "description": "Advanced growth, product, and strategy programs."
+      }
+    ],
+    "communities": [
+      {
+        "name": "Indie Hackers",
+        "url": "https://indiehackers.com",
+        "cost": "Free",
+        "description": "Community of bootstrapped founders with revenue transparency."
+      },
+      {
+        "name": "r/startups",
+        "url": "https://reddit.com/r/startups",
+        "cost": "Free",
+        "description": "Active subreddit with validation feedback threads."
+      },
+      {
+        "name": "Hacker News (Show HN)",
+        "url": "https://news.ycombinator.com",
+        "cost": "Free",
+        "description": "Tech community with product launch feedback."
+      },
+      {
+        "name": "Product Hunt",
+        "url": "https://producthunt.com",
+        "cost": "Free",
+        "description": "Product launch community with early adopter audience."
+      },
+      {
+        "name": "Lenny's Newsletter",
+        "url": "https://lennysnewsletter.com",
+        "cost": "~$150/yr",
+        "description": "Premium community of product managers and founders."
+      }
+    ]
+  },
+  "benchmark_reports": [
+    {
+      "name": "Unbounce Conversion Benchmark Report",
+      "url": "https://unbounce.com/conversion-benchmark-report",
+      "frequency": "Annual",
+      "key_data": "Landing page conversion rates by industry (~44K pages analyzed)"
+    },
+    {
+      "name": "Bessemer Cloud Index",
+      "url": "https://cloudindex.bvp.com",
+      "frequency": "Quarterly",
+      "key_data": "SaaS metrics benchmarks (NRR, margins, growth)"
+    },
+    {
+      "name": "OpenView SaaS Benchmarks",
+      "url": "https://openviewpartners.com/saas-benchmarks",
+      "frequency": "Annual",
+      "key_data": "CAC payback, expansion revenue, pricing models"
+    },
+    {
+      "name": "McKinsey State of AI",
+      "url": "https://mckinsey.com/capabilities/quantumblack/our-insights",
+      "frequency": "Annual",
+      "key_data": "Enterprise AI adoption rates and ROI data"
+    },
+    {
+      "name": "First Round State of Startups",
+      "url": "https://stateofstartups.firstround.com",
+      "frequency": "Annual",
+      "key_data": "Founder challenges, fundraising, hiring benchmarks"
+    }
+  ]
+}

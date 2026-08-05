@@ -1,0 +1,33 @@
+{
+  "version": "2026-03-07",
+  "validated_on": "2026-03-07",
+  "method": "Primary regulatory and official docs preferred; startup-specific references included for execution context.",
+  "sources": [
+    {"id":"sba-hiring","title":"Hire and Manage Employees","publisher":"U.S. SBA","url":"https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees","used_in":["references/hiring-sequencing.md"],"validated":true},
+    {"id":"sba-manage-business","title":"Manage Your Business","publisher":"U.S. SBA","url":"https://www.sba.gov/business-guide/manage-your-business","used_in":["references/founder-delegation-patterns.md"],"validated":true},
+    {"id":"bls-jolts","title":"Job Openings and Labor Turnover Survey","publisher":"U.S. BLS","url":"https://www.bls.gov/jlt/","used_in":["references/hiring-sequencing.md"],"validated":true},
+    {"id":"eeoc-preemployment","title":"Pre-Employment Inquiries","publisher":"EEOC","url":"https://www.eeoc.gov/pre-employment-inquiries-and-medical-questions-examinations","used_in":["references/structured-interviews.md"],"validated":true},
+    {"id":"opm-structured-interviews","title":"Structured Interviews","publisher":"U.S. OPM","url":"https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/","used_in":["references/structured-interviews.md"],"validated":true},
+    {"id":"shrm-interview-toolkit","title":"Conducting Effective Interviews","publisher":"SHRM","url":"https://www.shrm.org/topics-tools/tools/toolkits/conducting-effective-interviews","used_in":["references/structured-interviews.md"],"validated":true},
+    {"id":"sec-rule-701","title":"Rule 701","publisher":"U.S. SEC","url":"https://www.sec.gov/rules/final/33-7645.htm","used_in":["references/comp-and-equity-basics.md"],"validated":true},
+    {"id":"irs-classification","title":"Employee vs Contractor","publisher":"IRS","url":"https://www.irs.gov/newsroom/understanding-employee-vs-contractor-designation","used_in":["references/comp-and-equity-basics.md"],"validated":true},
+    {"id":"dol-flsa-17a","title":"Overtime Pay Requirements","publisher":"U.S. DOL","url":"https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime","used_in":["references/comp-and-equity-basics.md"],"validated":true},
+    {"id":"dol-warn","title":"Plant Closings and WARN","publisher":"U.S. DOL","url":"https://www.dol.gov/general/topic/termination/plantclosings","used_in":["references/termination-and-separation.md"],"validated":true},
+    {"id":"eeoc-retaliation","title":"Retaliation","publisher":"EEOC","url":"https://www.eeoc.gov/retaliation","used_in":["references/termination-and-separation.md"],"validated":true},
+    {"id":"nlrb-rights","title":"Employee Rights","publisher":"NLRB","url":"https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights","used_in":["references/termination-and-separation.md"],"validated":true},
+    {"id":"gitlab-remote-guide","title":"GitLab All-Remote Guide","publisher":"GitLab","url":"https://about.gitlab.com/company/culture/all-remote/guide/","used_in":["references/remote-team-management.md"],"validated":true},
+    {"id":"atlassian-playbook","title":"Atlassian Team Playbook","publisher":"Atlassian","url":"https://www.atlassian.com/team-playbook","used_in":["references/remote-team-management.md"],"validated":true},
+    {"id":"nist-ssdf","title":"NIST SSDF","publisher":"NIST","url":"https://csrc.nist.gov/pubs/sp/800/218/final","used_in":["references/remote-team-management.md"],"validated":true},
+    {"id":"firstround-review","title":"First Round Review","publisher":"First Round","url":"https://review.firstround.com/","used_in":["references/culture-and-values-design.md"],"validated":true},
+    {"id":"stripe-culture","title":"Stripe Culture","publisher":"Stripe","url":"https://stripe.com/jobs/culture","used_in":["references/culture-and-values-design.md"],"validated":true},
+    {"id":"hbr-monkey","title":"Management Time: Who's Got the Monkey?","publisher":"Harvard Business Review","url":"https://hbr.org/1999/11/management-time-whos-got-the-monkey","used_in":["references/founder-delegation-patterns.md"],"validated":true},
+    {"id":"hubspot-sales-hiring","title":"How to Hire Sales Reps","publisher":"HubSpot","url":"https://blog.hubspot.com/sales/how-to-hire-sales-reps","used_in":["references/first-sales-hire-playbook.md"],"validated":true},
+    {"id":"saastr-first-sales-hire","title":"The First Sales Hire","publisher":"SaaStr","url":"https://www.saastr.com/the-first-sales-hire/","used_in":["references/first-sales-hire-playbook.md"],"validated":true},
+    {"id":"salesforce-sales-hiring","title":"Sales Hiring","publisher":"Salesforce","url":"https://www.salesforce.com/blog/sales-hiring/","used_in":["references/first-sales-hire-playbook.md"],"validated":true}
+  ],
+  "validation_notes": [
+    "References are intentionally compact and split by topic for lazy loading.",
+    "Cross-skill reuse is used for legal and sales execution details to avoid duplication.",
+    "Sources validated on 2026-03-07."
+  ]
+}

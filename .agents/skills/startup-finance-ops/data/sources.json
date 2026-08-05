@@ -1,0 +1,39 @@
+{
+  "finance_ops_resources": [
+    {
+      "name": "Stripe Invoicing",
+      "url": "https://stripe.com/docs/invoicing",
+      "description": "Invoicing and payment collection for startups."
+    },
+    {
+      "name": "QuickBooks",
+      "url": "https://quickbooks.intuit.com/",
+      "description": "Bookkeeping, P&L, and reconciliation."
+    },
+    {
+      "name": "Mercury",
+      "url": "https://mercury.com/",
+      "description": "Business banking for startups."
+    },
+    {
+      "name": "Carta",
+      "url": "https://carta.com/",
+      "description": "Cap table management and 409A valuations."
+    },
+    {
+      "name": "Bessemer SaaS Benchmarks",
+      "url": "https://www.bvp.com/atlas",
+      "description": "Burn multiple and efficiency benchmarks."
+    },
+    {
+      "name": "ChartMogul SaaS Metrics",
+      "url": "https://chartmogul.com/reports/saas-benchmarks/",
+      "description": "MRR, churn, NRR benchmarks."
+    },
+    {
+      "name": "YC Startup School",
+      "url": "https://www.startupschool.org/",
+      "description": "Finance and runway basics for early-stage."
+    }
+  ]
+}

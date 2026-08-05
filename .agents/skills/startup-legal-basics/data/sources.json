@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "Startup Legal Basics Resources",
+    "version": "1.0",
+    "compiled_date": "2026-03-07",
+    "data_freshness_note": "Compiled from verified sources through early 2025. URLs, pricing, and regulatory status should be periodically verified.",
+    "disclaimer": "Not legal advice. Use these resources to prepare for and work efficiently with qualified counsel."
+  },
+  "books": [
+    {
+      "title": "Venture Deals",
+      "author": "Brad Feld & Jason Mendelson",
+      "year": 2019,
+      "edition": "4th",
+      "isbn13": "978-1119594826",
+      "key_contribution": "Definitive guide to term sheets, negotiation, and VC deal structure.",
+      "legal_topics": ["term_sheets", "equity", "cap_table", "board_governance"]
+    },
+    {
+      "title": "The Entrepreneur's Guide to Law and Strategy",
+      "author": "Constance Bagley & Craig Dauchy",
+      "year": 2017,
+      "edition": "5th",
+      "isbn13": "978-1285428499",
+      "key_contribution": "Comprehensive legal strategy for startups from formation through exit.",
+      "legal_topics": ["entity_formation", "ip", "employment", "contracting", "fundraising"]
+    },
+    {
+      "title": "A Manual of Style for Contract Drafting",
+      "author": "Kenneth A. Adams",
+      "year": 2017,
+      "edition": "4th",
+      "isbn13": "978-1634259644",
+      "key_contribution": "Precise contract drafting conventions to reduce ambiguity.",
+      "legal_topics": ["contracting"]
+    },
+    {
+      "title": "The GDPR Handbook",
+      "author": "Bart Willemsen",
+      "year": 2020,
+      "isbn13": "978-1838559359",
+      "key_contribution": "Practical GDPR implementation for technology companies.",
+      "legal_topics": ["privacy", "gdpr"]
+    },
+    {
+      "title": "Slicing Pie",
+      "author": "Mike Moyer",
+      "year": 2012,
+      "isbn13": "978-0615700625",
+      "key_contribution": "Dynamic equity split framework for early-stage co-founders.",
+      "legal_topics": ["equity_splits"]
+    }
+  ],
+  "formation_services": [
+    {
+      "name": "Stripe Atlas",
+      "url": "https://stripe.com/atlas",
+      "cost": "$500 one-time",
+      "includes": "DE C-Corp or LLC, EIN, stock issuance, 83(b) filing, banking, Orrick legal guide",
+      "note": "100,000+ companies formed as of 2025"
+    },
+    {
+      "name": "Clerky",
+      "url": "https://clerky.com",
+      "cost": "From ~$800",
+      "includes": "DE C-Corp formation, ongoing legal document management, post-incorporation setup",
+      "note": "Popular with YC companies; designed specifically for startups"
+    },
+    {
+      "name": "Firstbase",
+      "url": "https://firstbase.io",
+      "cost": "From ~$400",
+      "includes": "DE formation, EIN, registered agent, banking setup",
+      "note": "Budget option; good for non-US founders"
+    }
+  ],
+  "legal_resources": {
+    "free_templates_and_guides": [
+      {
+        "name": "Cooley GO",
+        "url": "https://cooleygo.com",
+        "description": "Free startup legal documents, formation guides, and tools from Cooley LLP.",
+        "topics": ["formation", "fundraising", "employment", "ip"]
+      },
+      {
+        "name": "Y Combinator Series A Term Sheet Template",
+        "url": "https://ycombinator.com/documents",
+        "description": "Open-source SAFE, Series A term sheet, and sales agreement templates.",
+        "topics": ["safe", "term_sheets", "sales_agreements"]
+      },
+      {
+        "name": "FAST Agreement (Founder Institute)",
+        "url": "https://fi.co/fast",
+        "description": "One-page standardized advisor agreement template.",
+        "topics": ["advisor_equity"]
+      },
+      {
+        "name": "Orrick Startup Toolkit",
+        "url": "https://startup.orrick.com",
+        "description": "Free legal guides and document templates for startups.",
+        "topics": ["formation", "employment", "ip", "fundraising"]
+      },
+      {
+        "name": "Stripe Atlas Legal Guide (Orrick)",
+        "url": "https://stripe.com/atlas/guides",
+        "description": "Comprehensive guide to startup legal basics included with Atlas.",
+        "topics": ["formation", "entity_selection", "ip", "equity"]
+      }
+    ],
+    "cap_table_management": [
+      {
+        "name": "Carta",
+        "url": "https://carta.com",
+        "cost": "From ~$2,400/yr (startup plan)",
+        "description": "Cap table management, 409A valuations, equity plan administration."
+      },
+      {
+        "name": "Pulley",
+        "url": "https://pulley.com",
+        "cost": "Free for <25 stakeholders / Paid from ~$50/mo",
+        "description": "Cap table management for startups; more affordable alternative to Carta."
+      },
+      {
+        "name": "AngelList Stack",
+        "url": "https://angellist.com",
+        "cost": "Free for fund admin",
+        "description": "Cap table, fund admin, and banking for startups."
+      }
+    ],
+    "privacy_compliance": [
+      {
+        "name": "IAPP (International Association of Privacy Professionals)",
+        "url": "https://iapp.org",
+        "cost": "Membership from ~$75/yr",
+        "description": "DPA templates, privacy law trackers, certification (CIPP/E, CIPM)."
+      },
+      {
+        "name": "Termly",
+        "url": "https://termly.io",
+        "cost": "Free tier / Paid from ~$15/mo",
+        "description": "Privacy policy generator, cookie consent banner, ToS generator."
+      },
+      {
+        "name": "Iubenda",
+        "url": "https://iubenda.com",
+        "cost": "Free tier / Paid from ~$29/yr",
+        "description": "Privacy/cookie policy generator, consent management."
+      },
+      {
+        "name": "OneTrust",
+        "url": "https://onetrust.com",
+        "cost": "Enterprise pricing",
+        "description": "Enterprise privacy management, data mapping, consent management."
+      }
+    ],
+    "eor_international_hiring": [
+      {
+        "name": "Deel",
+        "url": "https://deel.com",
+        "cost": "From ~$49/mo (contractors) / ~$599/mo (EOR)",
+        "description": "Global contractor payments and Employer of Record services."
+      },
+      {
+        "name": "Remote",
+        "url": "https://remote.com",
+        "cost": "From ~$29/mo (contractors) / ~$599/mo (EOR)",
+        "description": "Global HR platform with EOR in 60+ countries."
+      },
+      {
+        "name": "Oyster",
+        "url": "https://oysterhr.com",
+        "cost": "From ~$29/mo (contractors) / ~$599/mo (EOR)",
+        "description": "Distributed hiring platform with EOR and benefits."
+      }
+    ]
+  },
+  "regulatory_references": {
+    "entity_formation": {
+      "delaware_division_of_corporations": "https://corp.delaware.gov",
+      "irs_ein_application": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
+      "irs_form_15620_83b": "https://www.irs.gov/forms-pubs/about-form-15620",
+      "note_83b_form": "IRS Form 15620 introduced November 7, 2024, standardizing Section 83(b) election filing."
+    },
+    "privacy": {
+      "gdpr_full_text": "https://gdpr-info.eu",
+      "ccpa_cpra": "https://oag.ca.gov/privacy/ccpa",
+      "eu_standard_contractual_clauses": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en",
+      "us_state_privacy_tracker": "https://iapp.org/resources/article/us-state-privacy-legislation-tracker/",
+      "note_us_states": "20+ US states enacted comprehensive privacy laws by 2025."
+    },
+    "employment": {
+      "irs_worker_classification": "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee",
+      "dol_misclassification": "https://www.dol.gov/agencies/whd/flsa/misclassification",
+      "ftc_noncompete_rule": "https://www.ftc.gov/legal-library/browse/rules/noncompete-rule",
+      "note_noncompete": "FTC non-compete ban rule (April 2024) was blocked by federal court (Aug 2024). FTC dismissed appeal Sept 2025. Rule is NOT in effect."
+    },
+    "ip": {
+      "uspto_trademark_search": "https://tess2.uspto.gov",
+      "copyright_office": "https://copyright.gov",
+      "open_source_licenses": "https://opensource.org/licenses"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ci_sources": [
+    {
+      "name": "Crunchbase",
+      "url": "https://www.crunchbase.com",
+      "type": "Funding & Ownership",
+      "description": "Track competitor funding rounds, M&A activity, and board changes."
+    },
+    {
+      "name": "G2 / Capterra",
+      "url": "https://www.g2.com",
+      "type": "Reviews & Sentiment",
+      "description": "Analyze user reviews for feature gaps and common complaints."
+    },
+    {
+      "name": "LinkedIn Ad Library",
+      "url": "https://www.linkedin.com/ad-library/",
+      "type": "Marketing & Messaging",
+      "description": "See the exact ads and hooks competitors are currently testing."
+    },
+    {
+      "name": "BuiltWith",
+      "url": "https://builtwith.com",
+      "type": "Tech Stack",
+      "description": "Identify the underlying technology and integrations used by rivals."
+    },
+    {
+      "name": "VisualPing",
+      "url": "https://visualping.io",
+      "type": "Monitoring Tool",
+      "description": "Free tool to monitor visual changes on competitor pricing and doc pages."
+    },
+    {
+      "name": "Reddit (r/SaaS)",
+      "url": "https://www.reddit.com/r/SaaS/",
+      "type": "Community Voice",
+      "description": "Unfiltered discussions about category pain points and alternative hacks."
+    }
+  ]
+}

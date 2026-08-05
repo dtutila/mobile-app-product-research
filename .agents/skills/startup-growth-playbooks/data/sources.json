@@ -1,0 +1,62 @@
+{
+  "growth_newsletters": [
+    {
+      "name": "Lenny's Newsletter",
+      "url": "https://www.lennysnewsletter.com/",
+      "focus": "Product-Led Growth, GTM, and Growth Loops",
+      "description": "The #1 newsletter for product and growth leaders. Features deep dives into growth case studies with specific numbers."
+    },
+    {
+      "name": "Growth Design",
+      "url": "https://growth.design/",
+      "focus": "Product UX and Psychology-Led Growth",
+      "description": "Case studies on onboarding, activation, and retention using psychology-based design principles."
+    },
+    {
+      "name": "First Round Review",
+      "url": "https://review.firstround.com/",
+      "focus": "Early-Stage Growth and Leadership",
+      "description": "High-quality interviews with successful founders on how they achieved their first $1M ARR."
+    },
+    {
+      "name": "Demand Curve",
+      "url": "https://www.demandcurve.com/",
+      "focus": "Modern Growth Tactics and AEO/GEO",
+      "description": "Specific, tactical advice on SEO, paid ads, and the transition to AI-driven search (AEO/GEO)."
+    }
+  ],
+  "growth_podcasts": [
+    {
+      "name": "Lenny's Podcast",
+      "url": "https://www.lennyspodcast.com/",
+      "focus": "Product and Growth Strategies",
+      "description": "Interviews with growth experts from companies like Airbnb, Uber, and Slack."
+    },
+    {
+      "name": "Indie Hackers",
+      "url": "https://www.indiehackers.com/podcast",
+      "focus": "Bootstrapped Growth and Solo Founders",
+      "description": "Case studies of solo founders who grew products from $0 to $100K+ MRR."
+    },
+    {
+      "name": "Acquired",
+      "url": "https://www.acquired.fm/",
+      "focus": "Large-Scale Growth Stories and M&A",
+      "description": "Deep dives into the history and growth cycles of massive tech companies like Apple, NVIDIA, and Microsoft."
+    }
+  ],
+  "case_study_databases": [
+    {
+      "name": "Marketing Examples",
+      "url": "https://marketingexamples.com/",
+      "focus": "Copywriting and Content Marketing",
+      "description": "A collection of short, visual marketing case studies with specific results."
+    },
+    {
+      "name": "BuiltWith (Technology Trends)",
+      "url": "https://builtwith.com/",
+      "focus": "Market Share and Tool Adoption",
+      "description": "Track which growth tools are being adopted by top-tier startups."
+    }
+  ]
+}

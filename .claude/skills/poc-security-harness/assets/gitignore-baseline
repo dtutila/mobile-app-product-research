@@ -1,0 +1,42 @@
+# --- secrets (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets/
+
+# --- dependencies / build output ---
+node_modules/
+dist/
+build/
+.next/
+*.tsbuildinfo
+
+# --- local data (may contain real customer records) ---
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db
+uploads/
+tmp/
+storage/
+
+# --- logs (may contain tokens or PII) ---
+*.log
+logs/
+npm-debug.log*
+
+# --- tooling / editor ---
+.DS_Store
+coverage/
+.cache/
+.claude/settings.local.json
+
+# NOTE: lockfiles are NOT ignored. bun.lock / package-lock.json must be
+# committed — an uncommitted lockfile means an unreproducible dependency tree.

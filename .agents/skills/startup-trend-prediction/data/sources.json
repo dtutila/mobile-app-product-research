@@ -1,0 +1,81 @@
+{
+  "signal_sources": [
+    {
+      "name": "arXiv.org",
+      "type": "Primary (Technical)",
+      "url": "https://arxiv.org",
+      "cost": "Free",
+      "description": "Pre-print research papers in AI, Physics, Math. Best for leading technical signals (0-2 years ahead)."
+    },
+    {
+      "name": "GitHub Trending",
+      "type": "Usage (Developer)",
+      "url": "https://github.com/trending",
+      "cost": "Free",
+      "description": "Daily/Weekly/Monthly trending repositories. Best for identifying developer-led tool adoption."
+    },
+    {
+      "name": "Crunchbase",
+      "type": "Capital (Funding)",
+      "url": "https://www.crunchbase.com",
+      "cost": "Free / Paid",
+      "description": "Startup funding, M&A, and investor activity. Best for confirming VC interest and market consolidation."
+    },
+    {
+      "name": "Pitchbook",
+      "type": "Capital (Funding)",
+      "url": "https://pitchbook.com",
+      "cost": "Premium",
+      "description": "Deep venture capital and private equity data. Best for high-confidence market sizing and exit analysis."
+    },
+    {
+      "name": "Gartner Hype Cycle",
+      "type": "Adoption (Industry)",
+      "url": "https://www.gartner.com",
+      "cost": "Premium",
+      "description": "Formal analyst view on technology maturity. Best for enterprise adoption signals (3-7 years ahead)."
+    },
+    {
+      "name": "Hacker News (Algolia Search)",
+      "type": "Sentiment (Niche)",
+      "url": "https://hn.algolia.com",
+      "cost": "Free",
+      "description": "Searchable archive of technical community discussions. Best for early 'gut feeling' and pain point identification."
+    },
+    {
+      "name": "SEC Edgar",
+      "type": "Primary (Regulatory)",
+      "url": "https://www.sec.gov/edgar",
+      "cost": "Free",
+      "description": "Official 10-K, 10-Q filings. Best for identifying corporate strategy, risk factors, and budget shifts."
+    },
+    {
+      "name": "Google Trends",
+      "type": "Sentiment (Mass Market)",
+      "url": "https://trends.google.com",
+      "cost": "Free",
+      "description": "Search volume data. Best for identifying 'peak hype' and mass-market curiosity."
+    },
+    {
+      "name": "ProductHunt",
+      "type": "Usage (Early Stage)",
+      "url": "https://www.producthunt.com",
+      "cost": "Free",
+      "description": "Daily product launches. Best for identifying new 'point solutions' and interface trends."
+    },
+    {
+      "name": "Levels.fyi (Job Trends)",
+      "type": "Usage (Talent)",
+      "url": "https://www.levels.fyi/t/",
+      "cost": "Free / Paid",
+      "description": "Salary and hiring data. Best for tracking where technical talent is moving (Leading indicator of R&D focus)."
+    },
+    {
+      "name": "Statista",
+      "type": "Market Size",
+      "url": "https://www.statista.com",
+      "cost": "Paid",
+      "description": "Aggregated market statistics and forecasts. Best for top-down market sizing sanity checks."
+    }
+  ]
+}
